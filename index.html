@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FormFit – fit photos and scans to portal upload rules, offline</title>
+  <meta name="description" content="Resize, crop and compress photos, signatures and scans to the exact KB range a form portal demands. Runs entirely in your browser; nothing is uploaded.">
+  <meta name="theme-color" content="#1b6ef3">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top">
+    <div>
+      <h1>FormFit</h1>
+      <p class="tagline" data-i18n="tagline"></p>
+    </div>
+    <button id="lang" class="ghost" type="button" aria-label="Language">العربية</button>
+  </header>
+
+  <main>
+    <p class="privacy" data-i18n="privacy"></p>
+    <noscript><p class="error">FormFit needs JavaScript to run locally in your browser.</p></noscript>
+
+    <section class="card">
+      <h2><span class="num">1</span> <span data-i18n="step1"></span></h2>
+      <label for="preset" class="sr" data-i18n="choose_preset"></label>
+      <select id="preset"></select>
+      <div id="req" class="req" aria-live="polite"></div>
+      <p id="preset-note" class="note" hidden></p>
+
+      <div id="custom" class="grid" hidden>
+        <label><span data-i18n="out_format"></span>
+          <select id="c-output"><option value="jpeg">JPG</option><option value="pdf">PDF</option></select>
+        </label>
+        <label><span data-i18n="min_kb"></span> <input id="c-min" type="number" min="0" step="any" inputmode="decimal" placeholder="0"></label>
+        <label><span data-i18n="max_kb"></span> <input id="c-max" type="number" min="1" step="any" inputmode="decimal" placeholder="50"></label>
+        <label><span data-i18n="px_w"></span> <input id="c-w" type="number" min="1" inputmode="numeric" placeholder="413"></label>
+        <label><span data-i18n="px_h"></span> <input id="c-h" type="number" min="1" inputmode="numeric" placeholder="531"></label>
+        <p class="note full" data-i18n="custom_hint"></p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">2</span> <span data-i18n="step2"></span></h2>
+      <label id="drop" class="drop" for="file">
+        <input id="file" type="file" accept="image/*">
+        <span data-i18n="drop_hint"></span>
+      </label>
+      <p id="file-info" class="note" hidden></p>
+
+      <div id="cropui" hidden>
+        <canvas id="preview" aria-label="Crop preview"></canvas>
+        <p class="note" data-i18n="drag_hint"></p>
+        <label class="row"><span data-i18n="zoom"></span> <input id="zoom" type="range" min="1" max="4" step="0.01" value="1"></label>
+      </div>
+      <label class="row check"><input id="gray" type="checkbox"> <span data-i18n="grayscale"></span></label>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">3</span> <span data-i18n="step3"></span></h2>
+      <button id="go" class="primary" type="button" disabled data-i18n="make"></button>
+      <p id="status" class="note" aria-live="polite"></p>
+
+      <div id="result" hidden>
+        <ul id="checks" class="checks"></ul>
+        <img id="result-img" alt="Result preview" hidden>
+        <a id="download" class="primary link" download data-i18n="download"></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span data-i18n="footer"></span>
+    <a href="https://github.com/YOUR-USERNAME/formfit">GitHub</a>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

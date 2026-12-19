@@ -1,0 +1,13 @@
+{
+  "id": "generic-scan-jpg-100kb",
+  "name": "Scanned document → JPG, up to 100 KB (template)",
+  "category": "document",
+  "country": "any",
+  "output": "jpeg",
+  "minKB": 0,
+  "maxKB": 100,
+  "maxSide": 1400,
+  "background": "#ffffff",
+  "source": null,
+  "lastVerified": null
+}

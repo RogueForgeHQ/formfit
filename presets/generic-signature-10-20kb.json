@@ -1,0 +1,15 @@
+{
+  "id": "generic-signature-10-20kb",
+  "name": "Signature 350×150, 10–20 KB (template)",
+  "category": "signature",
+  "country": "any",
+  "output": "jpeg",
+  "minKB": 10,
+  "maxKB": 20,
+  "width": 350,
+  "height": 150,
+  "background": "#ffffff",
+  "notes": "Sign with a dark pen on white paper and photograph it in good light.",
+  "source": null,
+  "lastVerified": null
+}

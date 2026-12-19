@@ -1,0 +1,14 @@
+{
+  "id": "generic-photo-square-200kb",
+  "name": "Square photo 600×600, up to 200 KB (template)",
+  "category": "photo",
+  "country": "any",
+  "output": "jpeg",
+  "minKB": 0,
+  "maxKB": 200,
+  "width": 600,
+  "height": 600,
+  "background": "#ffffff",
+  "source": null,
+  "lastVerified": null
+}

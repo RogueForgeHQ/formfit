@@ -1,0 +1,15 @@
+{
+  "id": "generic-photo-20-50kb",
+  "name": "Passport-style photo, 3.5×4.5 cm, 20–50 KB (template)",
+  "category": "photo",
+  "country": "any",
+  "output": "jpeg",
+  "minKB": 20,
+  "maxKB": 50,
+  "width": 413,
+  "height": 531,
+  "background": "#ffffff",
+  "notes": "413×531 px is 3.5×4.5 cm at 300 dpi.",
+  "source": null,
+  "lastVerified": null
+}

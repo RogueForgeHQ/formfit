@@ -1,0 +1,12 @@
+{
+  "name": "FormFit",
+  "short_name": "FormFit",
+  "description": "Fit photos, signatures and scans to portal upload rules. Offline and private.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#1b6ef3",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
